@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты | OrangeFVBH</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height:1.65; color:#ffffff; background:#181818;
+            min-height:100vh; display:flex; flex-direction:column;
+        }
+        nav {
+            background:#222; box-shadow:0 4px 16px rgba(0,0,0,0.55);
+            position:sticky; top:0; z-index:100;
+            border-bottom:4px solid #FF8C42;
+        }
+        .nav-container { max-width:960px; margin:0 auto; padding:0 20px; }
+        nav ul {
+            list-style:none; display:flex; justify-content:center; flex-wrap:wrap;
+            padding:14px 0; gap:8px;
+        }
+        nav a {
+            color:#e0e0e0; text-decoration:none; padding:10px 24px; font-weight:600;
+            border-radius:8px; transition:all 0.22s ease;
+        }
+        nav a:hover, nav a.active {
+            color:#ffffff;
+            background:#FF8C42;
+            box-shadow:0 0 16px rgba(255,140,66,0.55), 0 3px 12px rgba(255,140,66,0.3);
+        }
+        main { flex:1; max-width:960px; margin:0 auto; padding:40px 20px; }
+        section {
+            background:#2a2a2a; border-radius:14px; box-shadow:0 6px 24px rgba(0,0,0,0.65);
+            padding:32px; margin:40px 0; border:1px solid #3a2a1a;
+        }
+        h2 {
+            color:#FF8C42; margin-bottom:24px; font-size:2rem;
+            text-shadow: 0 0 14px rgba(255,140,66,0.7);
+        }
+        .contacts-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0 48px;
+            table-layout: auto;
+        }
+        .contacts-table td {
+            padding: 14px 12px;
+            vertical-align: top;
+            border: none;
+            color: #ffffff;
+        }
+        .contacts-table .label {
+            font-weight: 600;
+            color: #FF8C42;
+            text-shadow: 0 0 8px rgba(255,140,66,0.6);
+            white-space: nowrap;
+            padding-right: 24px;
+        }
+        .contacts-table .value {
+            word-break: break-all;
+        }
+        .contacts-table a {
+            color: #FF8C42;
+            text-decoration: none;
+            font-weight: 500;
+            text-shadow: 0 0 6px rgba(255,140,66,0.5);
+        }
+        .contacts-table a:hover {
+            color: #FFAB91;
+            text-shadow: 0 0 10px rgba(255,140,66,0.7);
+        }
+
+        /* Форма обратной связи */
+        .feedback-form {
+            margin-top: 48px;
+            padding-top: 32px;
+            border-top: 1px solid #444;
+        }
+        .feedback-form h3 {
+            color: #FF8C42;
+            margin-bottom: 24px;
+            font-size: 1.6rem;
+            text-shadow: 0 0 10px rgba(255,140,66,0.6);
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #FF8C42;
+            font-weight: 500;
+            text-shadow: 0 0 6px rgba(255,140,66,0.4);
+        }
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid #444;
+            border-radius: 8px;
+            background: #333;
+            color: #ffffff;
+            font-size: 1rem;
+            transition: all 0.2s;
+        }
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #FF8C42;
+            box-shadow: 0 0 12px rgba(255,140,66,0.4);
+        }
+        .form-group textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+        .submit-btn {
+            background: #FF8C42;
+            color: #ffffff;
+            border: none;
+            padding: 14px 28px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.22s ease;
+            box-shadow: 0 0 16px rgba(255,140,66,0.5);
+        }
+        .submit-btn:hover {
+            background: #FFAB91;
+            box-shadow: 0 0 24px rgba(255,140,66,0.7);
+            transform: translateY(-2px);
+        }
+
+        footer {
+            text-align:center; padding:40px 20px; color:#aaa; font-size:0.98em;
+            margin-top:auto; background:#222; border-top:4px solid #FF8C42;
+        }
+
+        @media (max-width:640px) {
+            nav ul { flex-direction:column; gap:4px; }
+            nav a { padding:14px 28px; }
+            .contacts-table td { display:block; width:100%; padding:10px 0; }
+            .contacts-table .label { display:inline-block; min-width:100px; margin-right:12px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="skills.html">Навыки</a></li>
+                <li><a href="projects.html">Проекты</a></li>
+                <li><a href="media.html">Медиа</a></li>
+                <li><a href="contact.html" class="active">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Контакты</h2>
+            <p>Открыт к общению, стажировкам, совместным проектам и вопросам по коду.</p>
+
+            <table class="contacts-table">
+                <tr>
+                    <td class="label">Email:</td>
+                    <td class="value"><a href="mailto:orengegame@gmail.ru">orengegame@gmail.ru</a></td>
+                </tr>
+                <tr>
+                    <td class="label">Telegram:</td>
+                    <td class="value"><a href="https://t.me/Determination23" target="_blank">@Determination23</a></td>
+                </tr>
+                <tr>
+                    <td class="label">GitHub:</td>
+                    <td class="value"><a href="https://github.com/OrangeFVBH" target="_blank">github.com/OrangeFVBH</a></td>
+                </tr>
+            </table>
+
+            <!-- Форма обратной связи -->
+            <div class="feedback-form">
+                <h3>Напишите мне</h3>
+                <form action="https://formspree.io/f/твой_id" method="POST"> <!-- Замени на свой endpoint, например Formspree -->
+                    <div class="form-group">
+                        <label for="name">Имя / Ник:</label>
+                        <input type="text" id="name" name="name" placeholder="Ваше имя" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="Ваш email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Сообщение:</label>
+                        <textarea id="message" name="message" placeholder="Напишите, что хотели бы обсудить..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Отправить</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 OrangeFVBH</p>
+    </footer>
+
+</body>
+</html>

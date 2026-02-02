@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проекты | OrangeFVBH</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height:1.65; color:#ffffff; background:#181818;
+            min-height:100vh; display:flex; flex-direction:column;
+        }
+        nav {
+            background:#222; box-shadow:0 4px 16px rgba(0,0,0,0.55);
+            position:sticky; top:0; z-index:100;
+            border-bottom:4px solid #FF8C42;
+        }
+        .nav-container { max-width:960px; margin:0 auto; padding:0 20px; }
+        nav ul {
+            list-style:none; display:flex; justify-content:center; flex-wrap:wrap;
+            padding:14px 0; gap:8px;
+        }
+        nav a {
+            color:#e0e0e0; text-decoration:none; padding:10px 24px; font-weight:600;
+            border-radius:8px; transition:all 0.22s ease;
+        }
+        nav a:hover, nav a.active {
+            color:#ffffff;
+            background:#FF8C42;
+            box-shadow:0 0 16px rgba(255,140,66,0.55), 0 3px 12px rgba(255,140,66,0.3);
+        }
+        main { flex:1; max-width:960px; margin:0 auto; padding:40px 20px; }
+        section {
+            background:#2a2a2a; border-radius:14px; box-shadow:0 6px 24px rgba(0,0,0,0.65);
+            padding:32px; margin:40px 0; border:1px solid #3a2a1a;
+        }
+        h2 { color:#FF8C42; margin-bottom:24px; font-size:2.1rem; text-shadow:0 0 14px rgba(255,140,66,0.7); }
+        .project {
+            background:#333; border-radius:10px; padding:20px; margin-bottom:24px;
+            border-left:5px solid #FF8C42; transition:all 0.2s;
+        }
+        .project:hover {
+            transform:translateX(6px); box-shadow:0 0 20px rgba(255,140,66,0.35);
+        }
+        .project h3 { color:#FF8C42; margin:0 0 12px 0; font-size:1.45rem; text-shadow:0 0 8px rgba(255,140,66,0.6); }
+        .project p { margin:8px 0; color:#d0d0d0; }
+        .tech-tags {
+            display:flex; flex-wrap:wrap; gap:8px; margin:12px 0;
+        }
+        .tech-tags span {
+            background:#444; color:#FF8C42; padding:4px 12px; border-radius:16px;
+            font-size:0.9rem; font-weight:500;
+        }
+        .link {
+            display:inline-block; margin-top:12px; color:#FF8C42; font-weight:600;
+        }
+        .link:hover { color:#ffffff; text-decoration:underline; text-shadow:0 0 8px rgba(255,140,66,0.6); }
+        .wiki-section {
+            margin-top: 64px;
+            padding-top: 32px;
+            border-top: 1px solid #444;
+            text-align: center;
+        }
+        .wiki-section h3 {
+            color: #FF8C42;
+            margin-bottom: 24px;
+            text-shadow: 0 0 10px rgba(255,140,66,0.6);
+        }
+        .wiki-iframe {
+            width: 100%;
+            height: 620px;
+            border: none;
+            border-radius: 8px;
+            margin-top: 16px;
+            box-shadow: 0 0 16px rgba(255,140,66,0.3);
+            background: #222;
+        }
+        footer {
+            text-align:center; padding:40px 20px; color:#aaa; font-size:0.98em;
+            margin-top:auto; background:#222; border-top:4px solid #FF8C42;
+        }
+        @media (max-width:640px) {
+            nav ul { flex-direction:column; gap:4px; }
+            nav a { padding:14px 28px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="skills.html">Навыки</a></li>
+                <li><a href="projects.html" class="active">Проекты</a></li>
+                <li><a href="media.html">Медиа</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Мои проекты</h2>
+            <p>Все публичные репозитории на GitHub (по состоянию на февраль 2026).</p>
+
+            <div class="project">
+                <h3>VardaCRM</h3>
+                <p>Прототип CRM-приложения с фронтендом на Android (Kotlin) и лёгким бэкендом на Python (данные в JSON).</p>
+                <div class="tech-tags">
+                    <span>Kotlin</span><span>Android</span><span>Python</span><span>JSON</span><span>Gradle</span>
+                </div>
+                <a href="https://github.com/OrangeFVBH/VardaCRM" target="_blank" class="link">→ GitHub</a>
+            </div>
+
+            <div class="project">
+                <h3>SportComitetTask</h3>
+                <p>Учебное клиент-серверное приложение — справочник спортивных секций города Стерлитамак (Android + Flask-сервер, данные из Excel).</p>
+                <div class="tech-tags">
+                    <span>Kotlin</span><span>Android</span><span>Python</span><span>Flask</span><span>openpyxl</span><span>SQLite</span>
+                </div>
+                <a href="https://github.com/OrangeFVBH/SportComitetTask" target="_blank" class="link">→ GitHub</a>
+            </div>
+
+            <div class="project">
+                <h3>SkyFish</h3>
+                <p>Android-приложение на Kotlin (учебный проект / прототип). Стандартная структура Android Studio + Gradle.</p>
+                <div class="tech-tags">
+                    <span>Kotlin</span><span>Android</span><span>Gradle</span>
+                </div>
+                <a href="https://github.com/OrangeFVBH/SkyFish" target="_blank" class="link">→ GitHub</a>
+            </div>
+
+            <div class="project">
+                <h3>IT_TOP_College_PyGame</h3>
+                <p>Сборник заданий и мини-игр на PyGame из колледжа IT TOP (змейка, платформеры, аркады и т.д.).</p>
+                <div class="tech-tags">
+                    <span>Python</span><span>PyGame</span>
+                </div>
+                <a href="https://github.com/OrangeFVBH/IT_TOP_College_PyGame" target="_blank" class="link">→ GitHub</a>
+            </div>
+
+            <div class="project">
+                <h3>djangotest</h3>
+                <p>Первые эксперименты с Django: модели, views, админка, шаблоны — учебный проект по веб-разработке на Python.</p>
+                <div class="tech-tags">
+                    <span>Python</span><span>Django</span><span>HTML</span>
+                </div>
+                <a href="https://github.com/OrangeFVBH/djangotest" target="_blank" class="link">→ GitHub</a>
+            </div>
+
+            <div class="project">
+                <h3>PyGame</h3>
+                <p>Ранние эксперименты с библиотекой PyGame: базовые игры, анимации, обработка событий.</p>
+                <div class="tech-tags">
+                    <span>Python</span><span>PyGame</span>
+                </div>
+                <a href="https://github.com/OrangeFVBH/PyGame" target="_blank" class="link">→ GitHub</a>
+            </div>
+
+            <div class="project">
+                <h3>Cats</h3>
+                <p>Тестовый / шуточный проект (скорее всего связан с котиками — галерея, игра или эксперимент с графикой).</p>
+                <div class="tech-tags">
+                    <span>Python</span><span>PyGame</span>
+                </div>
+                <a href="https://github.com/OrangeFVBH/Cats" target="_blank" class="link">→ GitHub</a>
+            </div>
+
+            <div class="project">
+                <h3>fvbh1</h3>
+                <p>Один из самых первых проектов — вероятно, простые тесты, "hello world" или начальные эксперименты на Kotlin или Python.</p>
+                <div class="tech-tags">
+                    <span>Kotlin</span><span>или Python</span>
+                </div>
+                <a href="https://github.com/OrangeFVBH/fvbh1" target="_blank" class="link">→ GitHub</a>
+            </div>
+
+            <div class="project">
+                <h3>GitHubFlow</h3>
+                <p>Учебный репозиторий по освоению GitHub Flow — ветки, pull request, правильные коммиты.</p>
+                <div class="tech-tags">
+                    <span>Markdown</span><span>Git</span>
+                </div>
+                <a href="https://github.com/OrangeFVBH/GitHubFlow" target="_blank" class="link">→ GitHub</a>
+            </div>
+
+            <div class="project">
+                <h3>GitFlow</h3>
+                <p>Учебный репозиторий по классическому Git Flow — feature/develop/release/hotfix ветки.</p>
+                <div class="tech-tags">
+                    <span>Markdown</span><span>Git</span>
+                </div>
+                <a href="https://github.com/OrangeFVBH/GitFlow" target="_blank" class="link">→ GitHub</a>
+            </div>
+
+            <div class="wiki-section">
+                <h3>Рок-музыка (Википедия)</h3>
+                <p>Статья о рок-музыке: история, жанры, влияние и многое другое.(тренеровка iframe)</p>
+                <a href="https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%BA-%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0" target="_blank" class="repo-link">→ Открыть статью</a>
+                <iframe 
+                    src="https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%BA-%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0" 
+                    class="wiki-iframe" 
+                    title="Рок-музыка — Википедия"
+                    loading="lazy">
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 OrangeFVBH</p>
+    </footer>
+
+</body>
+</html>
